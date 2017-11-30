@@ -1,7 +1,6 @@
 <html>
 
 <body>
-<h1 class="title">Command Dictionary</h1>
 <div class="command_index">
   <h2 class="title">Index</h2>
   <ul>
