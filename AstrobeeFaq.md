@@ -1,5 +1,11 @@
 # Simulation
 
+## The simulation starts but there seems to be no data streaming from any sensors
+
+Gazebo uses a plugin based architecture. If you enable Gazebo support in flight software it simply builds a set of plugins that are loaded at run-time. If you haven't built the plugins, Gazebo will still run with a silent error.
+
+If you encounter this problem it's very likely that you compiled with `-DENABLE_GAZEBO=false`. You need to re-run cmake with `-DENABLE_GAZEBO=true` and rebuild with `make` to build the sensor plugins.
+
 ## Localization manager produces the following error
 
 `[ERROR] [...] : (ros.Astrobee./localization_manager) Could not toggle localization pipeline: ml`
