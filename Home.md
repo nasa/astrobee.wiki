@@ -1,3 +1,1 @@
-Welcome to the astrobee wiki!
-
-[F.A.Q.](AstrobeeFaq)
+Please visit the [Astrobee Documentation](https://nasa.github.io/astrobee/html/index.html)
